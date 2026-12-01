@@ -1,0 +1,9 @@
+description: "Attenuation for Swift: the rate an amplitude falls at along a distance, in nepers per metre, as a kind of quantity."
+topics:
+  - primitives
+  - quantity
+  - physics
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: atoms
